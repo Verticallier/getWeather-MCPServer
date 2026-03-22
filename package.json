@@ -1,0 +1,24 @@
+{
+  "name": "weather-mcp-server",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol server for fetching weather information",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "ts-node src/index.ts",
+    "build": "tsc"
+  },
+  "keywords": ["mcp", "weather", "api"],
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.27.1",
+    "node": "22.16.0",
+    "ts-node": "10.9.2",
+    "typescript": "5.8.3",
+    "zod": "3.25.42"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.29"
+    
+  }
+}
